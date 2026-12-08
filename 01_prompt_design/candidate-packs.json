@@ -1,0 +1,49 @@
+{
+  "packId": "daily-dive-001",
+  "title": "Daily Dive #001 — Cross-STEM Launch",
+  "mode": "daily",
+  "prompts": [
+    {
+      "id": "p-activation-fn",
+      "pillar": "ai-ml",
+      "promptText": "Name an activation function used in neural networks.",
+      "boundaryNote": "Includes classical, modern gating (GLU variants), and periodic activations (e.g. SIREN/Sine). Excludes loss functions and normalization layers."
+    },
+    {
+      "id": "p-continuous-dist",
+      "pillar": "ds-stats",
+      "promptText": "Name a continuous probability distribution.",
+      "boundaryNote": "Univariate or multivariate continuous distributions. Excludes discrete distributions (Poisson, Binomial, Bernoulli, Geometric)."
+    },
+    {
+      "id": "p-graph-algo",
+      "pillar": "cs-algo",
+      "promptText": "Name a graph traversal, shortest-path, or spanning-tree algorithm.",
+      "boundaryNote": "Classic graph search, shortest path, MST, SCC, and max-flow traversal algorithms."
+    },
+    {
+      "id": "p-nn-optimizer",
+      "pillar": "ai-ml",
+      "promptText": "Name an optimizer used to train neural networks.",
+      "boundaryNote": "First-order, adaptive, second-order/quasi-Newton, and distributed optimizers used in ML training."
+    },
+    {
+      "id": "p-math-inequality",
+      "pillar": "phys-math",
+      "promptText": "Name a named inequality in mathematics, physics, or statistics.",
+      "boundaryNote": "Recognized named bounds and inequalities (e.g., Cauchy-Schwarz, Hoeffding, Bell's, Heisenberg)."
+    },
+    {
+      "id": "p-dimred-cluster",
+      "pillar": "ds-stats",
+      "promptText": "Name a dimensionality reduction or clustering algorithm.",
+      "boundaryNote": "Linear/nonlinear manifold learners, matrix factorizations, and unsupervised clustering methods."
+    },
+    {
+      "id": "p-np-complete",
+      "pillar": "cs-algo",
+      "promptText": "Name an NP-complete decision or optimization problem.",
+      "boundaryNote": "Classic Karp-21 and modern NP-complete problems (decision or standard NP-hard optimization phrasing)."
+    }
+  ]
+}
